@@ -5,4 +5,4 @@ The main goal for our project is to build a machine that accurately cooks and se
 ### Potential Additional Features
 
 1. NFC card reader to activate machine (to mimic credit cart readers)
-1. 
+1. Topping dispenser (sesame seeds, green onions, etc.)
