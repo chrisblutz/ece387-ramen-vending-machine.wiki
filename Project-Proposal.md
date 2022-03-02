@@ -4,7 +4,7 @@ The main goal for our project is to build a machine that accurately cooks and se
 
 The process our machine will follow is:
 1. Put block of ramen noodles in the bowl
-1. Fill bowl with "boiling" water
+1. Fill bowl with "boiling" water *
 1. Let noodles "cook"
 1. Dump in user's chosen seasoning
 1. Stir in seasoning
