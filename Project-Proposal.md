@@ -1,3 +1,10 @@
+### Project Members
+
+- Yang Guo
+- Cole Hengstebeck
+- Christopher Lutz
+- Jake Russell
+
 ### Main Goal
 
 The main goal for our project is to build a machine that accurately cooks and seasons ramen noodles using certain customization options presented to the user.
