@@ -7,7 +7,7 @@
 
 ### Main Goal
 
-The main goal for our project is to build a machine that accurately cooks and seasons ramen noodles using certain customization options presented to the user.
+The main goal for our project is to build a machine that simulates accurately cooking and seasoning ramen noodles using certain customization options presented to the user.
 
 The process our machine will follow is:
 1. Put block of ramen noodles in the bowl
