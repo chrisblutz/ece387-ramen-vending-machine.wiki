@@ -1,26 +1,29 @@
-### Project Members
-
+# ECE387 Group Project - Ramen Vending Machine
+## Group Members:
 - Yang Guo
-- Cole Hengstebeck
-- Christopher Lutz
+- Cole Hnegstebeck
+- Chris Lutz
 - Jake Russell
 
-### Main Goal
+## Project
+Our project is to create a prototype ramen noodle vending machine. This prototype will simulate boiling water to cook noodles and dispensing flavor powder.
+The user can select a blend of different flavors or one flavor of varrying strength. There will be an interface such as a keypad for the user to specify their desired aspects of the ramen.
+Due to safety and time concerns, heating of water will be simulated in some way until much further in development.
 
-The main goal for our project is to build a machine that simulates accurately cooking and seasoning ramen noodles using certain customization options presented to the user.
+## Stretch Goals
+The following will be implemented as additional features if time allows
+- NFC Card reader to act as a payment method
+- Dispenser for toppings other than seasonings such as onions, sesame seeds, etc.
+- Actual water heating element
 
-The process our machine will follow is:
-1. Put block of ramen noodles in the bowl
-1. Fill bowl with "boiling" water *
-1. Let noodles "cook"
-1. Dump in user's chosen seasoning
-1. Stir in seasoning
-1. Indicate to user that the ramen is done
+## Member Tasks
+- Yang Guo: Project construction and polish
+- Cole Hnegstebeck: Hopper system for seasoning
+- Chris Lutz: Display and interface
+- Jake Russell: Water and cooking system
 
-*\*Project may use emulated heating elements such as LEDs, depending on how feasible it is to actually boil water in our machine.*
-
-### Potential Additional Features
-
-1. NFC card reader to activate machine (to mimic credit cart readers)
-1. Topping dispenser (sesame seeds, green onions, etc.)
-1. Actual water heating element
+## Rough Schedule
+- April 1, Reasearch done and parts ordered
+- April 22, Individual parts made and tested
+- April 29, Parts assembled together and whole project tested
+- May 6, Issues fixed, final touches done
