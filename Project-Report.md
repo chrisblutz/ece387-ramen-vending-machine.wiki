@@ -19,6 +19,16 @@ The design of our device consists of three main components: the user interface a
 
 ### User Interface and Control
 
+The user interface is an Elegoo LCD touchscreen attached to an Arduino Mega.  The logic for the device uses a state machine to perform its actions, where each action breaks down as follows:
+1. **Start screen**: in this state, the user is shown a button that creates a new order.  This is the state that the machine is in when it's not actually creating an order.  A help button is also shown here to give the user instructions on how to use the machine.
+2. **Seasoning choice**: here, the user chooses from three different seasonings to add to the order.  The seasonings are not actually dispensed during this step.  From this step, the user can either cancel the order (going back to step 1) or start the order (continue to the next step).
+3. **Seasoning dispensing**: in this step, the servos for the seasoning hoppers dispense the user's chosen seasonings into the noodle cup below.  After the dispensing has occurred, the device automatically continues to the next step.
+4. **Water dispensing**: here, the water from the reservoir is pumped into the cup.  When the pump finishes, the device continues into the next step.
+5. **Simulated cooking**: since our device does not actually include a heat source, this step merely imitates the cooking process that would take place in a real device.  After 10 seconds, the device continues to the next step.
+6. **Finished!**: here, the order is complete, so the user interface tells the user that their noodles are ready and asks them to enjoy!  After a few seconds, the system resets back to the first step, where the user (or another user) can place an order.
+
+At each step, the LCD includes a header (to tell the user what step the machine is on) and any buttons that the user can push appear on the screen.  For steps that do not include user input, the screen details what the step is doing.
+
 ### Seasoning Servos/Hoppers
 
 ### Water Dispenser
