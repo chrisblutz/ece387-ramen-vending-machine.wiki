@@ -9,7 +9,10 @@ This is the report for our group project for ECE 387 (Embedded Systems), where w
 
 ## How It Works
 
-The vending machine was inspired by Keurig machines for coffee, where the user inserts a cup and chooses a pod, then presses a button to make the coffee.  Our machine is similar, but for ramen noodles.  In a real version of the machine, the user would choose a cup of noodles (no included seasonings) and would place the cup into the machine.  Then, the user chooses the seasonings they'd like in their noodles (they can choose any number of seasonings).  Finally, the user presses the "Start Order" button and the machine begins working.
+The vending machine was inspired by Keurig machines for coffee, where the user inserts a cup and chooses a pod, then presses a button to make the coffee.  Our machine is similar, but for ramen noodles.  Our device is designed around this sequence:
+1. The user takes a cup of noodles (no included seasonings) and places it into the machine.
+2. Then, the user chooses the seasonings they'd like in their noodles (they can choose any number of seasonings).
+3. Finally, the user presses the "Start Order" button and the machine begins working.
 
 First, the machine dispenses the chosen seasonings using a servo-driven hopper system.  Next, a water pump from our reservoir pumps water into the cup.  Since our design is a prototype, we didn't include a heating element for the water or the cup, so our device simulates a cooking period of about 10 seconds instead.  When this cycle completes, the user interface informs the user that their noodles are ready, and the cup can be safely removed from the machine.
 
