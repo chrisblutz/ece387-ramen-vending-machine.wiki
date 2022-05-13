@@ -37,6 +37,14 @@ The Arduino handles the timings of the servos, which turn 180 degrees one direct
 
 ### Water Dispenser
 
+The water dispenser for our device consisted of a plastic tank (for our reservoir) and a submersed pump placed into the side of the reservoir and sealed.  The pump is then connected to a relay (since the pump required 12V power) which was fed by an external power supply and controlled by the Arduino.  The Arduino turns on the pump during the water dispensing step for a specified amount of time (which was calibrated by evaluating how much water was dispensed for different timings).
+
+The pump is connected via a clear tube to the rest of the device, and it connects to the seasoning dispenser above the noodle cup so that water can be dispensed straight down onto the noodles.
+
+### Device Construction
+
+As our device was a prototype, we built the structure of our device out of cardboard.  The main unit was a large box with a hole cut out for noodles to be placed inside.  This box also had a hole cut out of the top for the seasoning dispensing unit and the water hose.  Beside this main box, another box housed the relay and servo motor drivers, which were connected to the Arduino Mega that sat on top (the Arduino had to be outside the box since it has the LCD screen attached to it).  The water reservoir sat in a lined bin behind the main box so that it didn't leak and damage the rest of the machine.
+
 ## Demonstration
 
 Please see [this video](https://youtu.be/CGe3vBfs9eY) for a demonstration of the operation of our vending machine.
