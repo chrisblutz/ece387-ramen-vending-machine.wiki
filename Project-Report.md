@@ -31,6 +31,10 @@ At each step, the LCD includes a header (to tell the user what step the machine 
 
 ### Seasoning Servos/Hoppers
 
+The seasoning dispensing system consists of three servo motors that are attached to 3D-printed hoppers and drums.  Since we had three available seasonings, we attached three of these systems together to form our dispenser unit.  The servos were connected back into a servo motor driver (which was fed by a separate power supply), and the servo driver was then connected via I2C to the Arduino.
+
+The Arduino handles the timings of the servos, which turn 180 degrees one direction to dispense the seasoning from a cup in the top of the drum, and then they rotate back into their upright position so they are ready for the next order.  If multiple seasonings are selected, all selected drums turn at the same time (instead of one by one).
+
 ### Water Dispenser
 
 ## Demonstration
