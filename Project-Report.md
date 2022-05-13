@@ -76,3 +76,4 @@ Across all of our group members, we spent about XX hours building and testing th
 Our total cost for the project was approximately $X.XX for the following components:
 - [Arduino Mega](https://store.arduino.cc/products/arduino-mega-2560-rev3) ($42.40)
 - [Elegoo 2.8in TFT LCD Touch Screen](https://www.amazon.com/dp/B01EUVJYME) ($15.99)
+- [I2C Servo driver with 5 servos](https://www.amazon.com/dp/B08L7RQ1JJ?psc=1&ref=ppx_yo2ov_dt_b_product_details) ($18.99)
