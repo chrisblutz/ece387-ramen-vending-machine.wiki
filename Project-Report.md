@@ -51,7 +51,9 @@ Please see [this video](https://youtu.be/CGe3vBfs9eY) for a demonstration of the
 
 ## Libraries and References Used
 
-For the LCD, we used Elegoo's provided libraries (found [here](https://www.elegoo.com/products/elegoo-2-8-inches-tft-touch-screen)).
+For the LCD, we used Elegoo's provided libraries (found [here](https://www.elegoo.com/products/elegoo-2-8-inches-tft-touch-screen)).  For the servo driver, we used the Adafruit library for the driver [here](https://github.com/adafruit/Adafruit-PWM-Servo-Driver-Library), along with the built-in Arduino Wire library for I2C communication.
+
+The water pump did not use any libraries, as it is a on/off DC pump (no special control algorithm).
 
 ## Cost and Time Spent
 
