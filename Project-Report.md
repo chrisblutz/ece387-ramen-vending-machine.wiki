@@ -27,6 +27,10 @@ The design of our device consists of three main components: the user interface a
 
 Please see [this video](https://youtu.be/CGe3vBfs9eY) for a demonstration of the operation of our vending machine.
 
+## Libraries and References Used
+
+For the LCD, we used Elegoo's provided libraries (found [here](https://www.elegoo.com/products/elegoo-2-8-inches-tft-touch-screen)).
+
 ## Cost and Time Spent
 
 Across all of our group members, we spent about XX hours building and testing the project.
