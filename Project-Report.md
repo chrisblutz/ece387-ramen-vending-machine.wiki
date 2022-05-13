@@ -49,6 +49,14 @@ The pump is connected via a clear tube to the rest of the device, and it connect
 
 As our device was a prototype, we built the structure of our device out of cardboard.  The main unit was a large box with a hole cut out for noodles to be placed inside.  This box also had a hole cut out of the top for the seasoning dispensing unit and the water hose.  Beside this main box, another box housed the relay and servo motor drivers, which were connected to the Arduino Mega that sat on top (the Arduino had to be outside the box since it has the LCD screen attached to it).  The water reservoir sat in a lined bin behind the main box so that it didn't leak and damage the rest of the machine.
 
+## Design Process
+
+Since our device consists of many different components all working together, we built each individual component separately (servo system, user interface, water pump, etc.) and tested them individually to make sure that they operated as expected.  When each was operating as we wanted it to, we were able to link them all together into the state machine we were using for control, and we were then able to tweak timings for servo operation and water dispensing.
+
+At this point, we were also able to test the full sequence of operations of the device, from choice of seasonings to water dispensing and simulated cooking, so we could do final bug fixes and testing.
+
+After we had the devices themselves built and tested, we constructed the structure for the device from cardboard boxes and mounted the devices to them to produce the final result that we demoed.
+
 ## Demonstration
 
 Please see [this video](https://youtu.be/CGe3vBfs9eY) for a demonstration of the operation of our vending machine.
