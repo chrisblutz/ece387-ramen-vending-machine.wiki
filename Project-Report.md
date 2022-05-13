@@ -37,7 +37,9 @@ At each step, the LCD includes a header (to tell the user what step the machine 
 
 The seasoning dispensing system consists of three servo motors that are attached to 3D-printed hoppers and drums.  Since we had three available seasonings, we attached three of these systems together to form our dispenser unit.  The servos were connected back into a servo motor driver (which was fed by a separate power supply), and the servo driver was then connected via I2C to the Arduino.
 
-The Arduino handles the timings of the servos, which turn 180 degrees one direction to dispense the seasoning from a cup in the top of the drum, and then they rotate back into their upright position so they are ready for the next order.  If multiple seasonings are selected, all selected drums turn at the same time (instead of one by one).
+The Arduino handles the timings of the servos, which turn 180 degrees in one direction to dispense the seasoning from a cup on the top of the drum, and then they rotate back into their upright position so they are ready for the next order.  If multiple seasonings are selected, all selected drums turn at the same time (instead of one by one).
+
+This system scales easily. The drum can be modified to hold a different amount of seasoning, multiple servings of a seasoning can be done, and more hoppers can be added to increase variety. This method can also be used to add certain toppings such as sesame seeds. All 3D STL files for the models are in this repository and can be printed.
 
 ### Water Dispenser
 
@@ -57,17 +59,26 @@ At this point, we were also able to test the full sequence of operations of the 
 
 After we had the devices themselves built and tested, we constructed the structure for the device from cardboard boxes and mounted the devices to them to produce the final result that we demoed.
 
+## Wiring
+See the parts list below for the parts used in this project.
+
+The LCD touch screen gets placed on the Arduino as a hat. There should only be one possible way the pins align with the Arduino.
+
+For the I2C servo controller, SCL and SDA get connected between the IC and the Arduino. Then 5V and GND are connected to power the IC. Lastly, external power needs to be connected to the terminals on the driver board. This is dedicated current for the servos to not overload the Arduino, 4.5V was used for our project.
+
+The water pump needs to be operated using a relay. 5V and GND are connected to the relay board and the input pin is connected to Arduino pin 23. Again, an external power supply is used to power the pump. GND is connected directly between the power supply and the pump. The 9V wire from the power supply is connected to the normally closed port on the relay and the positive wire for the pump is connected to common.
+
 ## Demonstration
 
 Please see [this video](https://youtu.be/CGe3vBfs9eY) for a demonstration of the operation of our vending machine.
 
 ## Libraries and References Used
 
-For the LCD, we used Elegoo's provided libraries (found [here](https://www.elegoo.com/products/elegoo-2-8-inches-tft-touch-screen)).  The examples included with the Elegoo library were used as reference material for drawing shapes and text onto the display.
+For the LCD, we used Elegoo's provided libraries (found [here](https://www.elegoo.com/products/elegoo-2-8-inches-tft-touch-screen)).  The examples included in the Elegoo library were used as reference material for drawing shapes and text onto the display.
 
 For the servo driver, we used the Adafruit library for the driver [here](https://github.com/adafruit/Adafruit-PWM-Servo-Driver-Library), along with the built-in Arduino Wire library for I2C communication.
 
-The water pump did not use any libraries, as it is a on/off DC pump (no special control algorithm).
+The water pump did not use any libraries, as it is an on/off DC pump (no special control algorithm).
 
 ## Cost and Time Spent
 
@@ -77,3 +88,4 @@ Our total cost for the project was approximately $X.XX for the following compone
 - [Arduino Mega](https://store.arduino.cc/products/arduino-mega-2560-rev3) ($42.40)
 - [Elegoo 2.8in TFT LCD Touch Screen](https://www.amazon.com/dp/B01EUVJYME) ($15.99)
 - [I2C Servo driver with 5 servos](https://www.amazon.com/dp/B08L7RQ1JJ?psc=1&ref=ppx_yo2ov_dt_b_product_details) ($18.99)
+- [Relay module](https://www.amazon.com/Channel-Indicator-Arduino-Raspberry-Official/dp/B0899L3CC3/ref=sr_1_10?crid=7F6DB9LVF8Y4&keywords=arduino%2Brelay&qid=1652469365&sprefix=arduino%2Brelay%2Caps%2C89&sr=8-10&th=1) ($6.99)
