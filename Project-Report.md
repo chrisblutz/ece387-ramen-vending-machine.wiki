@@ -14,7 +14,8 @@ The vending machine was inspired by Keurig machines for coffee, where the user i
 2. Then, the user chooses the seasonings they'd like in their noodles (they can choose any number of seasonings).
 3. Finally, the user presses the "Start Order" button and the machine begins working.
 
-First, the machine dispenses the chosen seasonings using a servo-driven hopper system.  Next, a water pump from our reservoir pumps water into the cup.  Since our design is a prototype, we didn't include a heating element for the water or the cup, so our device simulates a cooking period of about 10 seconds instead.  When this cycle completes, the user interface informs the user that their noodles are ready, and the cup can be safely removed from the machine.
+Once the user has finalized their order, the machine takes over and performs the remaining steps automatically. 
+ First, the machine dispenses the chosen seasonings using a servo-driven hopper system.  Next, a water pump from our reservoir pumps water into the cup.  Since our design is a prototype, we didn't include a heating element for the water or the cup, so our device simulates a cooking period of about 10 seconds instead.  When this cycle completes, the user interface informs the user that their noodles are ready, and the cup can be safely removed from the machine.
 
 ## Design Components
 
